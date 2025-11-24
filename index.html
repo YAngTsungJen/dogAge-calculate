@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>狗狗 → 人類年齡換算計算機</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+<div class="container">
+<h1>🐶 狗狗年齡換算機</h1>
+
+<label>輸入狗狗出生日期：</label>
+<input type="date" id="birthdate" />
+
+<label>選擇體型：</label>
+<select id="size">
+<option value="mini">迷你犬（≤ 4 kg）</option>
+<option value="small">小型犬（≤ 9 kg）</option>
+<option value="medium">中型犬（9–23 kg）</option>
+<option value="large">大型犬（23–45 kg）</option>
+<option value="giant">巨型犬（＞45 kg）</option>
+</select>
+
+<button onclick="calculate()">計算</button>
+
+<div id="result"></div>
+</div>
+<script src="./all.js"></script>
+</body>
+</html>
